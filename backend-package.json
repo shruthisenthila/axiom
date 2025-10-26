@@ -1,0 +1,21 @@
+{
+  "name": "axiom-ocr-backend",
+  "version": "1.0.0",
+  "description": "Backend API for DeepSeek OCR integration with Axiom Notes",
+  "main": "backend-ocr-api.js",
+  "scripts": {
+    "start": "node backend-ocr-api.js",
+    "dev": "nodemon backend-ocr-api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["ocr", "deepseek", "api", "express"],
+  "author": "Axiom Notes",
+  "license": "MIT"
+}
